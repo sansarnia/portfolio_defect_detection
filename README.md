@@ -3,7 +3,7 @@
 A computer vision inspection system that uses dynamic coordinate transformation to achieve rotation-independent component placement verification, to facilitate the localization of missing parts by the operator.
 
 <p align="center">
-  <img src="./demo_line_flow.gif" width="400" alt="Demo">
+  <img src="./demo_line_flow.gif" width="700" alt="Demo">
 </p>
 
 ## Features
@@ -112,7 +112,7 @@ The `xmltorules.py` utility converts production XML files into the required `rul
 
 ## 🔧 How It Works
 <p align="center">
-  <img src="./demo.gif" width="400" alt="Demo">
+  <img src="./demo.gif" width="700" alt="Demo">
 </p>
 ### 1. Reference Point Detection
 - YOLO detects reference points (`ref` class) on the object
