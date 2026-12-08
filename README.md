@@ -3,7 +3,7 @@
 A computer vision inspection system that uses dynamic coordinate transformation to achieve rotation-independent component placement verification, to facilitate the localization of missing parts by the operator.
 
 ![Demo](./demo.gif)
-![Demo2](./demo_line_flow)
+![Demo](./demo_line_flow)
 
 ## Features
 
