@@ -114,6 +114,7 @@ The `xmltorules.py` utility converts production XML files into the required `rul
 <p align="center">
   <img src="./demo.gif" width="700" alt="Demo">
 </p>
+
 ### 1. Reference Point Detection
 - YOLO detects reference points (`ref` class) on the object
 - Any two reference points are used to establish coordinate system
